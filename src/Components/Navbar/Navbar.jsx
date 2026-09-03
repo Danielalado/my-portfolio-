@@ -30,7 +30,7 @@ export default function Navbar() {
     setBurgerClass("burger-bar unclicked")
     setMenuClass("menu hidden")
     setMenuClicked(false)
-}
+    }
 
     return(
     <div className="navbar">

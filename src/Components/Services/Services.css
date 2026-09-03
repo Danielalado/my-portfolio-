@@ -47,6 +47,9 @@
 
 .services-cards{
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* gap: 2rem; */
     /* display: grid;
     grid-template-columns: repeat(3, 1fr);
      */
@@ -60,8 +63,8 @@
     height: 20rem;
     background-color: var(--text-div-background-main-color);
     color: var(--secondary-text-color);
-    margin: 0.5rem;
-    margin-top: 3rem;
+    /* margin: 0.5rem; */
+    /* margin-top: 3rem; */
     padding: 0.5rem;
     border-radius: 1rem;
     border: var(--border);
@@ -105,8 +108,10 @@
 }
 
 .card-description{
-    margin-top: 1rem;
-    color: var(--primary-text-color);
+  margin-top: 1rem;
+  text-align: start;
+  color: var(--primary-text-color);
+
 }
 
 .card-bottom-line{

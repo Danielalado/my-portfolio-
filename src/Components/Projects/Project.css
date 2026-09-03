@@ -60,7 +60,8 @@
     width: 40rem;
     border-top-left-radius: 1.3rem;
     border-bottom-left-radius: 1.3rem;
-    padding: 0.15rem 0.5rem;
+    padding: 0.3rem;
+    margin: 0.3rem 0.3rem;
     transition: 0.3s ease;
     object-fit: fill;
 }
