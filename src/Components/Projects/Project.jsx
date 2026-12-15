@@ -5,14 +5,24 @@ import Arrow from "../../assets/HeaderImages/right-arrow.png"
 import Coffee from "../../assets/ProjectImages/Coffee.png"
 import EBooks from "../../assets/ProjectImages/EBook.png"
 import Journey from "../../assets/ProjectImages/Journey.png"
-import Gadget1 from "../../assets/ProjectImages/desing1.jpg"
-import Gadget2 from "../../assets/ProjectImages/desing2.jpg"
-import Gadget3 from "../../assets/ProjectImages/desing3.jpg"
-import Gadget4 from "../../assets/ProjectImages/desing4.jpg"
-import Gadget5 from "../../assets/ProjectImages/desing5.jpg"
-import Gadget6 from "../../assets/ProjectImages/desing6.jpg"
-import Gadget7 from "../../assets/ProjectImages/desing7.jpg"
-import Gadget8 from "../../assets/ProjectImages/desing8.jpg"
+import Gadget1 from "../../assets/ProjectImages/design1.jpg"
+import Gadget2 from "../../assets/ProjectImages/design2.jpg"
+import Gadget3 from "../../assets/ProjectImages/design3.jpg"
+import Gadget4 from "../../assets/ProjectImages/design4.jpg"
+import Gadget5 from "../../assets/ProjectImages/design5.jpg"
+import Gadget6 from "../../assets/ProjectImages/design6.jpg"
+import Gadget7 from "../../assets/ProjectImages/design7.jpg"
+import Gadget8 from "../../assets/ProjectImages/design8.jpg"
+import Gadget9 from "../../assets/ProjectImages/design9.jpg"
+import Gadget10 from "../../assets/ProjectImages/design10.jpg"
+import Gadget11 from "../../assets/ProjectImages/design11.png"
+import Gadget12 from "../../assets/ProjectImages/design12.png"
+import Gadget13 from "../../assets/ProjectImages/design13.jpg"
+import Gadget14 from "../../assets/ProjectImages/design14.jpg"
+import Gadget15 from "../../assets/ProjectImages/design15.jpg"
+import Gadget16 from "../../assets/ProjectImages/design16.jpg"
+import Gadget17 from "../../assets/ProjectImages/design17.jpg"
+
 
 import "./Project.css"
 
@@ -232,25 +242,25 @@ export default function Project() {
 
             <div className="gadgets">
                 <div className="gadget">
-                    {/* <img src={Gadget1} alt="" /> */}
+                    <img src={Gadget11} alt="" />
                     <h3 className="gadget-name">CERTIFICATE DESIGNS</h3>
                     <a href=""><h5 className="add-cart">EPLORE MORE</h5></a>
                 </div>
 
                 <div className="gadget">
-                    {/* <img src={Gadget1} alt="" /> */}
+                    <img src={Gadget12} alt="" />
                     <h3 className="gadget-name">CERTIFICATE DESIGNS</h3>
                     <a href=""><h5 className="add-cart">EPLORE MORE</h5></a>
                 </div>
 
                 <div className="gadget">
-                    {/* <img src={Gadget2} alt="" /> */}
+                    <img src={Gadget14} alt="" />
                     <h3 className="gadget-name">CITATION DESIGNS</h3>
                     <a href=""><h5 className="add-cart">EPLORE MORE</h5></a>
                 </div>
 
                 <div className="gadget">
-                    {/* <img src={Gadget2} alt="" /> */}
+                    <img src={Gadget13} alt="" />
                     <h3 className="gadget-name">CITATION DESIGNS</h3>
                     <a href=""><h5 className="add-cart">EPLORE MORE</h5></a>
                 </div>
@@ -293,7 +303,7 @@ export default function Project() {
                 </div>
 
                 <div className="gadget">
-                    <img src={Gadget2} alt="" />
+                    <img src={Gadget9} alt="" />
                     <h3 className="gadget-name">CHURCH DESIGNS</h3>
                     <a href=""><h5 className="add-cart">EPLORE MORE</h5></a>
                 </div>
@@ -305,25 +315,31 @@ export default function Project() {
                 </div>
 
                 <div className="gadget">
-                    <img src={Gadget1} alt="" />
+                    <img src={Gadget16} alt="" />
                     <h3 className="gadget-name">BUSINESS DESIGNS</h3>
                     <a href=""><h5 className="add-cart">EPLORE MORE</h5></a>
                 </div>
 
                 <div className="gadget">
-                    {/* <img src={Gadget1} alt="" /> */}
+                    <img src={Gadget10} alt="" />
                     <h3 className="gadget-name">BIRTHDAY DESIGNS</h3>
                     <a href=""><h5 className="add-cart">EPLORE MORE</h5></a>
                 </div>
 
                 <div className="gadget">
-                    {/* <img src={Gadget1} alt="" /> */}
+                    <img src={Gadget15} alt="" />
                     <h3 className="gadget-name">BIRTHDAY DESIGNS</h3>
                     <a href=""><h5 className="add-cart">EPLORE MORE</h5></a>
                 </div>
 
                 <div className="gadget">
                     <img src={Gadget7} alt="" />
+                    <h3 className="gadget-name">PRODUCT DESIGNS</h3>
+                    <a href=""><h5 className="add-cart">EPLORE MORE</h5></a>
+                </div>
+
+                <div className="gadget">
+                    <img src={Gadget17} alt="" />
                     <h3 className="gadget-name">PRODUCT DESIGNS</h3>
                     <a href=""><h5 className="add-cart">EPLORE MORE</h5></a>
                 </div>
