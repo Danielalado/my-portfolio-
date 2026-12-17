@@ -264,18 +264,22 @@
 /* graphic section stars here  */
 #gadgets{
     padding: 2rem 5rem;
+    /* width: 100%; */
 }
 
 .gadgets-title{
-    /* display: flex; */
+    display: flex;
+    flex-direction: column;
     justify-content: center;
     margin-top: 4rem;
+    width: 100%;
 }
 
 .graphic-design-top{
     color: var(--secondary-text-color);
     font-size: 4rem;
     line-height: 1.1;
+    width: 100%;
 }
 
 .graphic-design-bottom{
@@ -357,11 +361,10 @@ margin-top: 2rem;
 .add-cart{
     background: var(--text-div-background-right);
     margin: 0.5rem 0;
-    padding: 0.5rem 6.5rem;
+    padding: 0.5rem 5rem;
     border-radius: 0.3rem;
     cursor: pointer;
     color: var(--secondary-text-color);
-    /* transition: 0.9s ease; */
 }
 
 .gadget:hover .add-cart{
@@ -369,14 +372,11 @@ margin-top: 2rem;
     color: black;
     transition: 0.5s;
 }
-/* responsiveness */
-
-/* responsiveness */
-/* graphic section ends here */
 
 .view-project{
     display: flex;
-    margin-top: 2rem;
+    margin-top: -0.5rem;
+    margin-bottom: -3rem;
     align-items: center;
     gap: 0.5rem;
     padding: 0.5rem 0.7rem;
@@ -405,7 +405,236 @@ margin-top: 2rem;
     transform: translateX(0.2rem);
 }
 
+/*graphic section responsiveness starts here */
 
+/* Smartphones (Portrait): 320px - 480px */
+@media (min-width: 320px) and (max-width: 480px) {
+
+    #gadgets{
+        padding: 0.5rem;
+    }
+
+    .gadgets-title{
+    margin-top: 4rem;
+}
+
+    .graphic-design-top{
+    font-size: 2rem;
+    width: 100%;
+    }
+
+    .graphic-design-bottom{
+    font-size: 1.9rem;
+    margin-bottom: -0.5rem;
+    }
+
+    .graphic-design-description{
+    font-size: 0.9rem;
+    }
+
+    .gadgets {
+        gap: 0.8rem;
+    }
+
+    .gadget {
+        width: 100%;
+    }
+
+    .gadget img {
+        width: 100%;
+        height: max-content;
+    }
+
+    .gadget-name{
+        margin-top: 1rem;
+        margin-bottom: -0.2rem;
+        font-size: 1rem;
+    }
+
+    .add-cart {
+        width: 100%;
+        padding: 0.5rem 4rem;
+        margin-bottom: -0.15rem;
+        text-align: center;
+        font-size: 0.8rem;
+    }
+}
+
+
+/* Mobiles (Landscape): 481px - 767px */
+@media (min-width: 481px) and (max-width: 767px) {
+
+     #gadgets{
+        padding: 0.5rem;
+    }
+
+    .gadgets-title{
+        margin-top: 4rem;
+    }
+
+    .graphic-design-top{
+    font-size: 2.5rem;
+    width: 100%;
+    }
+
+    .graphic-design-bottom{
+    font-size: 2.2rem;
+    margin-bottom: -0.5rem;
+    }
+
+    .graphic-design-description{
+    font-size: 1.2rem;
+    }
+
+    .gadgets {
+        gap: 1rem;
+    }
+
+    .gadget {
+        width: 90%;
+    }
+
+    .gadget img {
+        width: 100%;
+        height: max-content;
+    }
+
+    .gadget-name{
+        margin-top: 1rem;
+        margin-bottom: -0.2rem;
+        font-size: 1.3rem;
+    }
+
+    .add-cart {
+        width: 100%;
+        padding: 0.5rem 4rem;
+        margin-bottom: -0.15rem;
+        text-align: center;
+        font-size: 0.9rem;
+    }
+
+    .view-project{
+        margin-top: 1rem;
+    }
+}
+
+
+/* Tablets (Portrait): 768px - 1024px */
+ @media (min-width: 768px) and (max-width: 1024px) {
+
+    #gadgets{
+        padding: 0.5rem;
+    }
+
+    /* .gadgets-title{
+        margin-top: rem;
+    } */
+
+    .graphic-design-top{
+    font-size: 3.5rem;
+    width: 100%;
+    }
+
+    .graphic-design-bottom{
+    font-size: 3.3rem;
+    /* margin-bottom: -0.5rem; */
+    }
+
+    .graphic-design-description{
+    font-size: 2rem;
+    }
+
+    .gadgets {
+        gap: 1.5rem;
+    }
+
+    .gadget {
+        width: 99%;
+    }
+
+    .gadget img {
+        width: 100%;
+        height: max-content;
+    }
+
+    .gadget-name{
+        margin-top: 1rem;
+        margin-bottom: -0.2rem;
+        font-size: 2rem;
+    }
+
+    .add-cart {
+        width: 100%;
+        padding: 0.5rem 4rem;
+        margin-bottom: -0.15rem;
+        text-align: center;
+        font-size: 1.5rem;
+    }
+
+    .view-project{
+        margin-top: 1rem;
+        font-size: 1.7rem;
+    }
+}
+
+
+/* Tablets (Landscape): 768px - 1024px */
+/* @media (min-width: 768px) and (max-width: 1024px) and (orientation: landscape) {
+    .gadgets {
+        gap: 1rem;
+    }
+
+    .gadget {
+        width: 23%;
+    }
+
+    .gadget img {
+        width: 100%;
+        height: 14rem;
+    }
+
+    .add-cart {
+        width: 100%;
+        padding: 0.5rem;
+        text-align: center;
+    }
+} */
+
+
+/* Laptops and Desktops: 1025px - 1280px */
+/* @media (min-width: 1025px) and (max-width: 1280px) {
+    .gadgets {
+        gap: 1rem;
+    }
+
+    .gadget {
+        width: 22%;
+    }
+
+    .gadget img {
+        width: 100%;
+        height: 17rem;
+    }
+} */
+
+
+/* Large Desktops: 1281px and above */
+/* @media (min-width: 1281px) {
+    .gadgets {
+        gap: 1rem;
+    }
+
+    .gadget {
+        width: 20rem;
+    }
+
+    .gadget img {
+        width: 20rem;
+        height: 20rem;
+    }
+} */
+
+/* graphic section and responsiveness ends here */
 
 
 /* Smartphones (320px – 480px) */
@@ -424,6 +653,12 @@ margin-top: 2rem;
     font-size: 0.9rem;
 }
 
+.project_buttons{
+    width: 90%;
+    font-size: 0.8rem;
+    /* padding: 0.7rem; */
+}
+
 .project-cards{
     flex-direction: column-reverse;
     width: 95%;
@@ -431,7 +666,7 @@ margin-top: 2rem;
 }
 
 .project-left img{
-    width: 100%;
+    width: 97%;
     height: 16rem;
     border-radius: 0 0 1rem 1rem;
 }
@@ -451,6 +686,11 @@ margin-top: 2rem;
     flex-direction: column;
     align-items: flex-start;
     gap: 0.5rem;
+}
+
+.view-project{
+    margin-top: 0.7rem;
+    margin-bottom: -4rem;
 }
 
 }

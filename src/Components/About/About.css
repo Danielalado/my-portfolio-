@@ -179,16 +179,18 @@
 .about-description,
 .more-about-description{
     text-align: center;
+    width: 95%;
     /* margin-bottom: -2rem; */
 }
 
 .about-my-works{
     justify-content: center;
+    width: 100%;
 }
 
 .right-col{
-    width: 20rem;
-    height: 20rem;
+    width: 18rem;
+    height: 18rem;
 }
 
 }

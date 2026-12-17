@@ -231,7 +231,7 @@ export default function Project() {
 
 {/* graphic section starts here */}
 
-<section id="gadgets">
+{ <section id="gadgets">
             <div className="gadgets-title" id="graphic_design">
                 <h1 className="graphic-design-top">Graphic Design</h1>
                 <h1 className="graphic-design-bottom">Works</h1>
@@ -345,14 +345,14 @@ export default function Project() {
                 </div>
 
             </div>
-        </section>
+        </section>}
 {/* graphic section ends here */}
             
 
-            <div className="view-project">
+            { <div className="view-project">
                 <p>VIEW ALL PROJECTS</p>
                 <img src={Arrow} alt="" />
-            </div>
+            </div> }
 
         </div>
     )
